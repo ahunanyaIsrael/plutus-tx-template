@@ -17,11 +17,11 @@
 
 Before diving into code, ensure your development environment is configured properly:
 
-* **GHC & Cabal**: Install [GHC](https://www.haskell.org/ghc/) and [Cabal](https://www.haskell.org/cabal/) via the Haskell Platform.
-* **Plutus Dependencies**: Clone and follow the Plutus repository instructions for setting up the Plutus libraries (`plutus-ledger-api`, `plutus-tx`, etc.).
-* **Directory**: Navigate to your project root, e.g. `~/projects/auction`.
+- **GHC & Cabal**: Install [GHC](https://www.haskell.org/ghc/) and [Cabal](https://www.haskell.org/cabal/) via the Haskell Platform.
+- **Plutus Dependencies**: Clone and follow the Plutus repository instructions for setting up the Plutus libraries (`plutus-ledger-api`, `plutus-tx`, etc.).
+- **Directory**: Navigate to your project root, e.g. `~/projects/auction`.
 
-*Commands:*
+_Commands:_
 
 ```bash
 # Update package index
@@ -137,10 +137,10 @@ main = hspec $
 
 A complete `TxInfo` has many fields. For unit tests, stub them out:
 
-* Use `AssocMap.empty` for maps.
-* `mempty` for monoidal fields (`txInfoFee`, `txInfoMint`).
-* `always` for validity.
-* `Spending (TxOutRef (TxId "") 0)` for purpose.
+- Use `AssocMap.empty` for maps.
+- `mempty` for monoidal fields (`txInfoFee`, `txInfoMint`).
+- `always` for validity.
+- `Spending (TxOutRef (TxId "") 0)` for purpose.
 
 This minimalist context lets you test branches without a full ledger.
 
@@ -155,8 +155,8 @@ cabal build --enable-tests
 cabal test
 ```
 
-* **Unit tests** pass for invalid contexts.
-* Add more `it` blocks to cover other branches (first bid, refund, payout).
+- **Unit tests** pass for invalid contexts.
+- Add more `it` blocks to cover other branches (first bid, refund, payout).
 
 # 7. 🧪 Property-Based Testing
 
@@ -193,3 +193,5 @@ Add a second test suite in `.cabal` if desired.
 | **AssocMap**      | Internal map type used by Plutus for associating keys to values in contexts (`Datum`, etc.). |
 | **Hspec**         | Haskell testing framework for behavior‐driven development.                                   |
 | **QuickCheck**    | Library for property‐based testing in Haskell.                                               |
+
+Israel Ahunanya
