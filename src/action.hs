@@ -43,5 +43,6 @@ highestBid auction
 closeAuction :: Auction -> Auction
 closeAuction auction = auction { closed = True }
 
+
 -- Helper: we need maximumBy
 import Data.List (maximumBy)
