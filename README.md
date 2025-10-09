@@ -69,16 +69,19 @@ auction/                     # Project root
    ```bash
    nix-shell
    ```
+
 2. **Update Cabal index**:
 
    ```bash
    cabal update
    ```
+
 3. **Install dependencies & build**:
 
    ```bash
    cabal build --enable-tests
    ```
+
 4. **Generate Blueprints**:
 
    ```bash
@@ -100,8 +103,8 @@ cabal test auction-tests
 cabal test
 ```
 
-* **`auction-tests`**: Unit tests for the Auction Validator.
-* **`minting-tests`**: Unit tests for the Minting Policy (if configured).
+- **`auction-tests`**: Unit tests for the Auction Validator.
+- **`minting-tests`**: Unit tests for the Minting Policy (if configured).
 
 ## 6. 🧪 Property-Based Testing
 
@@ -123,6 +126,7 @@ To verify invariants using QuickCheck:
        , test-framework
      default-language: Haskell2010
    ```
+
 2. Run the property suite:
 
    ```bash
@@ -131,9 +135,9 @@ To verify invariants using QuickCheck:
 
 ## 7. 🚀 Usage
 
-* **Deploy** your compiled Plutus script on a Cardano network by submitting the generated blueprint JSON via your deployment tooling.
-* **Customize** `AuctionParams` (seller, currency symbol, token name, minimum bid, end time) in `GenAuctionValidatorBlueprint.hs` before generating the blueprint.
-* **Extend** the contract logic in `src/AuctionValidator.hs` and re-run tests to ensure correctness.
+- **Deploy** your compiled Plutus script on a Cardano network by submitting the generated blueprint JSON via your deployment tooling.
+- **Customize** `AuctionParams` (seller, currency symbol, token name, minimum bid, end time) in `GenAuctionValidatorBlueprint.hs` before generating the blueprint.
+- **Extend** the contract logic in `src/AuctionValidator.hs` and re-run tests to ensure correctness.
 
 ## 8. 📖 Glossary
 
@@ -151,6 +155,6 @@ To verify invariants using QuickCheck:
 
 ---
 
-*Updated by Coxygen Global - Bernard Sibanda*
-*Date: 15 September 2025*
-
+_Updated by Coxygen Global - Bernard Sibanda_
+_Date: 15 September 2025_
+_Developer: Israel Ahunanya_
